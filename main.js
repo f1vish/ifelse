@@ -11,3 +11,26 @@ if (sum % 5 === 0) {
 } else {
   alert("Сума не кратна 5");
 }
+
+
+// 2
+
+const menu =
+  "1 - Чай\n" +
+  "2 - Кава\n" +
+  "3 - Сік\n" +
+  "4 - Вода";
+
+const choice = prompt(menu);
+
+if (choice === "1") {
+  alert("Ви обрали чай");
+} else if (choice === "2") {
+  alert("Ви обрали каву");
+} else if (choice === "3") {
+  alert("Ви обрали сік");
+} else if (choice === "4") {
+  alert("Ви обрали воду");
+} else {
+  alert("Такого напою у нас нема");
+}
