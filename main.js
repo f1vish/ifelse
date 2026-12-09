@@ -34,3 +34,18 @@ if (choice === "1") {
 } else {
   alert("Такого напою у нас нема");
 }
+
+
+// 3
+
+const amount = Number(prompt("Введіть суму покупки:"));
+
+let finalAmount = amount;
+
+if (amount > 800) {
+  finalAmount = amount * 0.95;
+} else if (amount > 500) {
+  finalAmount = amount * 0.97;
+}
+
+alert("Остаточна сума покупки: " + finalAmount + " грн");
