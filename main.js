@@ -49,3 +49,17 @@ if (amount > 800) {
 }
 
 alert("Остаточна сума покупки: " + finalAmount + " грн");
+
+
+// 4
+
+const Num1 = Number(prompt("Введіть перше число:"));
+const Num2 = Number(prompt("Введіть друге число:"));
+
+const isDivide = Num1 % Num2
+
+if(isDivide === 0) {
+    console.log(true);
+} else {
+    console.log(false);
+}
