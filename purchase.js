@@ -1,12 +1,12 @@
 const amountInput = prompt("Введіть суму покупки:");
 
 if (amountInput === null || amountInput.trim() === "") {
-  alert("Помилка: ви не ввели суму покупки.");
+  alert("Ви не ввели суму покупки");
 } else {
   const amount = Number(amountInput);
 
   if (Number.isNaN(amount) || amount <= 0) {
-    alert("Помилка: введіть коректне додатне число.");
+    alert("Введіть коректне додатне число");
   } else {
     let finalAmount = amount;
 
